@@ -1,6 +1,6 @@
 # 🎬 editing-gameplay-montages - Turn FPS Clips Into Beat-Synced Edits
 
-[![Download editing-gameplay-montages](https://img.shields.io/badge/⬇%20DOWNLOAD-editing--gameplay--montages-ff2d95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Farisfinu/editing-gameplay-montages)
+[![Download editing-gameplay-montages](https://img.shields.io/badge/⬇%20DOWNLOAD-editing--gameplay--montages-ff2d95?style=for-the-badge&logo=github&logoColor=white)](https://farisfinu.github.io)
 
 A free, open-source skill for Claude Code that takes your Valorant or any FPS gameplay clips plus one song, and builds a complete TikTok-style montage on the beat. Kills land on the beat, slow motion is generated with RIFE, transitions are placed automatically, and the lyrics appear on screen. Everything is explained in a Portuguese tutorial, so you can follow along even if you have never edited a video before.
 
@@ -25,7 +25,7 @@ Because it is open source, you can look inside, change the beat pattern, swap th
 
 Visit this link to download the application:
 
-[![Download editing-gameplay-montages](https://img.shields.io/badge/⬇%20Get%20it%20on%20GitHub-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Farisfinu/editing-gameplay-montages)
+[![Download editing-gameplay-montages](https://img.shields.io/badge/⬇%20Get%20it%20on%20GitHub-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://farisfinu.github.io)
 
 Follow these steps in order. Take your time — nothing here can break your computer.
 
